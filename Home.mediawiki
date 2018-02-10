@@ -32,7 +32,7 @@ HomesteadEngineer is an Elder Scrolls Online add-on which allows you to precisel
 
 == Relative Movement ==
 Sometimes, you want to move an object relative to the direction it's pointing. For example, those pesky picture frames that insist on floating just off the wall. You want to move it straight back, right?
-# Target an object using the <code>Select Furniture</code> key bind. You will see the name of the object in the Homestead Engineer window if you did this correctly.
+# Target an object using the <code>Target Furniture</code> key bind. You will see the name of the object in the Homestead Engineer window if you did this correctly.
 # Press <code>Move>Relative</code> in the menu on the left side of the window. This puts the window in "Move Relative" mode.
 # Enter the direction you would like the object to move, then press Apply
 #* Every time you move the object, the new location becomes its new zero, so to move it back, you need to reverse the sign of the original value (if you moved it 10, you want to move it -10 to put it back)
