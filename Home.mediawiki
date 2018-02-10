@@ -2,7 +2,7 @@ HomesteadEngineer is an Elder Scrolls Online add-on which allows you to precisel
 
 == Getting Started ==
 # Install the add-on. Regardless of how you install it, you need to end up with a directory named <code>HomesteadEngineer</code> in your AddOns folder (<code>My Documents\Elder Scrolls Online\live\AddOns</code>)
-# In ESO, go into your <code>Controls</code> settings and bind a key to <code>Homestead Engineer>Select Furniture</code>.
+# In ESO, go into your <code>Controls</code> settings and bind a key to <code>Homestead Engineer>Target Furniture</code>.
 # Enter a home that you own, and enter edit mode (Press F5, by default)
 # Point your cursor at a piece of furniture, so that it has a glowing border
 # Press the key that you bound above
@@ -14,7 +14,7 @@ HomesteadEngineer is an Elder Scrolls Online add-on which allows you to precisel
 #* Don't be afraid to experiment. If a piece of furniture gets lost, you can always get it back by opening the <code>Browse</code> pane (Press R, by default), then going to the <code>Retrieve</code> tab
 
 == Using Local Coordinates ==
-# Target an object that you want to place furniture in relation to, using the <code>Select Furniture</code> key bind. You will see the name of the object in the Homestead Engineer window if you did this correctly.
+# Target an object that you want to place furniture in relation to, using the <code>Target Furniture</code> key bind. You will see the name of the object in the Homestead Engineer window if you did this correctly.
 #* For my explanation, I'll assume you targeted a dining chair
 # Press <code>Local Coordinates>From target</code> in the menu on the left side of the window. This tells the add-on that the currently targeted object is the center of the world.
 #* You can confirm that this setting has been made by viewing the copied coordinates in <code>Local Coordinates>Enter origin</code> and even adjust it there.
