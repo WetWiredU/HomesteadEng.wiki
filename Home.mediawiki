@@ -23,7 +23,7 @@ HomesteadEngineer is an Elder Scrolls Online add-on which allows you to precisel
 # Press <code>Set Location>Local</code> in the menu on the left side of the window. This puts the window in "Set Local" mode
 # Enter the position for the second object relative to the first, then press Apply
 #* For my dining chair, positive Z is toward the lip of the chair, positive X is toward the chair's left, and positive Y is straight up. The chair is positioned from a point between the bottom of its legs.
-#* I'll put the apple near the front edge of the chair by setting its coordinates to X:0 Y:60 Z:20 , because I want to lift it off the ground by 60 units and bring it forward by 20 units.
+#* I'll put the apple near the front edge of the chair by setting its coordinates to X:0 Y:60 Z:20 , because I want to lift it off the ground by 60 centimeters and bring it forward by 20 centimeters.
 #* You can always guess where it needs to be and fine tune the coordinates as you go
 # Target another object that you want to place relative to the first object
 #* How about a second chair?
