@@ -14,8 +14,8 @@
 == Using Local Coordinates ==
 # Target an object that you want to place furniture in relation to, using the <code>Target Furniture</code> key bind. You will see the name of the object in the Homestead Engineer window if you did this correctly.
 #* For my explanation, I'll assume you targeted a dining chair
-# Press <code>Local Coordinates>From target</code> in the menu on the left side of the window. This tells the add-on that the currently targeted object is the center of the world.
-#* You can confirm that this setting has been made by viewing the copied coordinates in <code>Local Coordinates>Enter origin</code> and even adjust it there.
+# Press <code>Config Local Coords>Set from target</code> in the menu on the left side of the window. This tells the add-on that the currently targeted object is the center of the world.
+#* You can confirm that this setting has been made by viewing the copied coordinates in <code>Config Local Coords>Edit origin</code> and even adjust it there.
 # Target an object that you want to place relative to the first object
 #* How about an apple?
 # Press <code>Set Location>Local</code> in the menu on the left side of the window. This puts the window in "Set Local" mode
