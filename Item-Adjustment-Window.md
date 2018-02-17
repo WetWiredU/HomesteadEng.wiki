@@ -22,8 +22,8 @@ For each of these adjustments, up to three submodes are available:
 * Relative -- You are adjusting relative to the object's current location or orientation.
 
 In addition, the menu provides two options for configuring your Local Coordinates:
-* Enter origin -- Use a numeric entry mode to set the zero and rotation of your local coordinates. This is most useful for writing down a useful Local Coordinate system and restoring it later.
-* From target -- Do not change mode, but set the local coordinates so that the currently targeted furniture is at zero, and the rotation matches that furniture. Once you get one piece of furniture perfectly aligned, you can use this command to align your coordinates to that furniture
+* Edit origin -- Use a numeric entry mode to set the zero and rotation of your local coordinates. This is most useful for writing down a useful Local Coordinate system and restoring it later.
+* Set from target -- Do not change mode, but set the local coordinates so that the currently targeted furniture is at zero, and the rotation matches that furniture. Once you get one piece of furniture perfectly aligned, you can use this command to align your coordinates to that furniture
 
 ## Adjustment Section (Mode & Coordinates)
 The Mode display tells you what the Coordinates mean and what the Apply button (or Enter key) will do. See the Menu Section documentation for a summary of the Modes.  In the Set modes, the Coordinates will follow the object when it moves, until you start to change them; to discard your changes, press the Reset button. In other modes, pressing Reset will set all Coordinates to zero. You can press the Tab key to quickly switch between fields. You can press the Enter key to quickly Apply the current changes. You can press Escape to exit the edit field.
