@@ -1,3 +1,5 @@
+To view this content in video form, go to https://www.youtube.com/watch?v=RwlvKVVA-DQ
+
 == Setup ==
 # Install the add-on. Regardless of how you install it, you need to end up with a directory named <code>HomesteadEngineer</code> in your AddOns folder (<code>My Documents\Elder Scrolls Online\live\AddOns</code>)
 # In ESO, go into your <code>Controls</code> settings and bind a key to <code>Homestead Engineer>Target Furniture</code>.
