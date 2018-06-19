@@ -35,3 +35,4 @@ The Target Item display tells you all the relevant information about the current
 * Sub-Category -- This is the sub category that the game assigns this item, as seen in the furnishing browser
 * Theme -- This is the theme or style that the game assigns this item, as seen in the Purchase tab of the furnishing browser
 * Size -- This is the physical size of the object on each axis, if its rotations are all zero. It is important to note that the point from which you place the object is not directly related to its size. For some objects, that point is far outside the object!
+* Origin -- This is the location of the point on the object that you grab it from, and of which you set the coordinates. Knowing this and the size can help you to center or align objects with odd origins. 
