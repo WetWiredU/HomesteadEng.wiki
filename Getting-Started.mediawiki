@@ -38,3 +38,6 @@ Sometimes, you want to move an object relative to the direction it's pointing. F
 #* Every time you move the object, the new location becomes its new zero, so to move it back, you need to reverse the sign of the original value (if you moved it 10, you want to move it -10 to put it back)
 #* In the case of the painting, positive Z is probably the direction it is facing, so I enter X:0 Y:0 Z:-5 to move it backwards
 #If the object moved in the direction you wanted, but not far enough, you can repeat the movement by pressing Apply or the Enter key repeatedly
+
+== Modifying Out-of-bounds Furniture ==
+When you've placed furniture in places you cannot get to and you want to move it, usually your only option is to retrieve it and place it again. Instead, from the same place, you can select the furniture then press the Target Furniture keybind to target it in Homestead Engineer then move it.
