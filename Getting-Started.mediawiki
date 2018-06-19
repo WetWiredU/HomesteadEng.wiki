@@ -40,4 +40,4 @@ Sometimes, you want to move an object relative to the direction it's pointing. F
 #If the object moved in the direction you wanted, but not far enough, you can repeat the movement by pressing Apply or the Enter key repeatedly
 
 == Modifying Out-of-bounds Furniture ==
-When you've placed furniture in places you cannot get to and you want to move it, usually your only option is to retrieve it and place it again. Instead, from the same place, you can select the furniture then press the Target Furniture keybind to target it in Homestead Engineer then move it.
+When you've placed furniture in places you cannot get to and you want to move it, usually your only option is to retrieve it and place it again. Instead, from the Retrieve tab of the furniture browser, you can select the furniture then press the Target Furniture keybind to target it in Homestead Engineer then move it.
